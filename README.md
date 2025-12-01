@@ -1,12 +1,23 @@
 # 🏡 Hotel de Campo
 
-Proyecto académico para la gestión de un hotel de campo, incluyendo administración de reservas, clientes, habitaciones y servicios.  
+Proyecto académico para la gestión de un hotel de campo, incluyendo administración de reservas, clientes, habitaciones y servicios. Como parte de la materia de Desarrollo de Aplicaciones Web en el 5to semestre de la Licenciatura en Ingenieria de Software.
 
-## ✨ Características principales
+
+##  Características principales
 •⁠  ⁠Gestión de clientes (alta, consulta, actualización, eliminación).
-•⁠  ⁠Administración de habitaciones (disponibilidad, tipo, precio).
+•⁠  ⁠Administración de habitaciones (disponibilidad, tipo y precio).
 •⁠  ⁠Registro de reservas.
-•⁠  ⁠Control de empleados y servicios adicionales.
 •⁠  ⁠Interfaz amigable y organizada.
 
-## 🗂️ Estructura del proyecto
+##  Tecnologias utilizadas.
+•⁠  ⁠HTML
+•⁠  ⁠CSS
+•⁠  ⁠JavaScript
+•⁠  ⁠PHPmyAdmin
+•⁠  ⁠PHP
+
+
+
+
+
+  
